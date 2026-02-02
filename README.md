@@ -5,8 +5,24 @@
 
 <!-- ✨ Animated Typing Tagline -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=700&size=26&duration=2500&pause=700&center=true&vCenter=true&width=700&height=60&lines=Frontend+Developer+%28React.js%29+💻;MERN+Stack+Intern+🚀;Building+Responsive+UI+%26+Web+Apps+✨" alt="Typing SVG" />
+  <img 
+    src="https://readme-typing-svg.demolab.com
+    ?font=Fira+Code
+    &weight=700
+    &size=26
+    &pause=800
+    &center=true
+    &vCenter=true
+    &width=700
+    &height=60
+    &color=36BCF7
+    &lines=Frontend+Developer+%28React.js%29+💻
+    ;MERN+Stack+Intern+🚀
+    ;Building+Responsive+UI+%26+Web+Apps+✨"
+    alt="Typing SVG"
+  />
 </p>
+
 
 ---
 
